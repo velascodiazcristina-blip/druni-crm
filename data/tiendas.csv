@@ -1,0 +1,15 @@
+id_tienda,tienda,ciudad,comunidad,latitud,longitud,tipo,superficie_m2,horario_laborable,geofence_activo
+T01,Druni Gran Vía,Madrid,Comunidad de Madrid,40.42,-3.705,Calle,420,10:00-21:30,1
+T02,Druni Salamanca,Madrid,Comunidad de Madrid,40.429,-3.68,Calle,360,10:00-21:30,1
+T03,Druni La Vaguada,Madrid,Comunidad de Madrid,40.478,-3.711,Centro comercial,290,10:00-22:00,1
+T04,Druni Príncipe Pío,Madrid,Comunidad de Madrid,40.421,-3.72,Centro comercial,310,10:00-22:00,1
+T05,Druni Passeig de Gràcia,Barcelona,Cataluña,41.3917,2.1649,Calle,450,10:00-21:30,1
+T06,Druni Diagonal Mar,Barcelona,Cataluña,41.4101,2.215,Centro comercial,320,10:00-22:00,1
+T07,Druni La Maquinista,Barcelona,Cataluña,41.44,2.196,Centro comercial,300,10:00-22:00,1
+T08,Druni Colón,Valencia,Comunitat Valenciana,39.469,-0.37,Calle,340,10:00-21:30,1
+T09,Druni Aqua,Valencia,Comunitat Valenciana,39.456,-0.349,Centro comercial,280,10:00-22:00,1
+T10,Druni Nervión,Sevilla,Andalucía,37.383,-5.972,Centro comercial,330,10:00-22:00,1
+T11,Druni Gran Vía Bilbao,Bilbao,País Vasco,43.263,-2.934,Calle,310,10:00-21:30,1
+T12,Druni Independencia,Zaragoza,Aragón,41.654,-0.879,Calle,290,10:00-21:30,1
+T13,Druni Larios,Málaga,Andalucía,36.721,-4.42,Calle,300,10:00-21:30,1
+T14,Druni Maisonnave,Alicante,Comunitat Valenciana,38.345,-0.488,Calle,270,10:00-21:30,1

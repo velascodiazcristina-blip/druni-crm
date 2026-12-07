@@ -1,0 +1,60 @@
+sku,categoria,subcategoria,marca,producto,precio_pvp,duracion_estimada_dias,marca_propia,muestra_disponible
+DR-FAC-001,Cuidado facial,Sérum,Druni Lab,Sérum vitamina C 15%,29.9,40,1,1
+DR-FAC-002,Cuidado facial,Sérum,Aurélia,Sérum ácido hialurónico,34.5,45,0,1
+DR-FAC-003,Cuidado facial,Sérum,Dermia Pure,Sérum niacinamida 10%,19.9,35,0,1
+DR-FAC-004,Cuidado facial,Sérum,Nordhaus Skin,"Sérum retinol 0,3%",39,40,0,1
+DR-FAC-005,Cuidado facial,Sérum,Vellora,Sérum péptidos reafirmante,46.5,45,0,0
+DR-FAC-006,Cuidado facial,Sérum,Dermia Pure,Sérum antimanchas,32.9,40,0,0
+DR-FAC-007,Cuidado facial,Sérum,Botanica 9,Sérum calmante centella,27.5,35,0,0
+DR-FAC-008,Cuidado facial,Sérum,Druni Lab,Sérum iluminador glow,24.9,30,1,0
+DR-FAC-009,Cuidado facial,Crema hidratante,Druni Lab,Crema hidratante 24h,22.9,50,1,1
+DR-FAC-010,Cuidado facial,Crema hidratante,Aurélia,Crema rica nutritiva,38,55,0,1
+DR-FAC-011,Cuidado facial,Crema hidratante,Dermia Pure,Gel-crema oil free,21.5,50,0,0
+DR-FAC-012,Cuidado facial,Crema hidratante,Vellora,Crema reafirmante noche,52,60,0,1
+DR-FAC-013,Cuidado facial,Crema hidratante,Botanica 9,Crema barrera calmante,24.9,50,0,0
+DR-FAC-014,Cuidado facial,Limpiador,Dermia Pure,Gel limpiador suave,15.9,60,0,0
+DR-FAC-015,Cuidado facial,Limpiador,Nordhaus Skin,Agua micelar,12.5,55,0,0
+DR-FAC-016,Cuidado facial,Limpiador,Druni Lab,Aceite limpiador,18.9,60,1,0
+DR-FAC-017,Cuidado facial,Limpiador,Aurélia,Espuma limpiadora,16.5,60,0,0
+DR-FAC-018,Cuidado facial,Protector solar,Dermia Pure,Fluido SPF50+,19.9,45,0,0
+DR-FAC-019,Cuidado facial,Protector solar,Nordhaus Skin,Crema SPF50 con color,24.5,50,0,0
+DR-FAC-020,Cuidado facial,Protector solar,Sol & Sal,Stick SPF50,15.9,60,0,0
+DR-FAC-021,Cuidado facial,Protector solar,Druni Lab,Gel SPF30 mate,17.5,45,1,0
+DR-FAC-022,Cuidado facial,Contorno de ojos,Druni Lab,Contorno de ojos cafeína,19.9,60,1,0
+DR-FAC-023,Cuidado facial,Contorno de ojos,Nordhaus Skin,Contorno de ojos retinol,34,60,0,1
+DR-FAC-024,Cuidado facial,Contorno de ojos,Vellora,Contorno de ojos péptidos,39.5,70,0,1
+DR-FAC-025,Cuidado facial,Mascarilla facial,Botanica 9,Mascarilla de arcilla,14.9,45,0,0
+DR-FAC-026,Cuidado facial,Mascarilla facial,Aurélia,Mascarilla hidrogel noche,21,40,0,0
+DR-MAQ-001,Maquillaje,Base,Kora Colour,Base fluida skin tint,26.9,90,0,0
+DR-MAQ-002,Maquillaje,Base,Velvet Noir,Base cobertura alta,32.5,90,0,0
+DR-MAQ-003,Maquillaje,Base,Druni Lab,Sérum-base luminosa,29.9,80,1,0
+DR-MAQ-004,Maquillaje,Labial,Velvet Noir,Labial mate larga duración,18.9,120,0,0
+DR-MAQ-005,Maquillaje,Labial,Kora Colour,Bálsamo labial tintado,12.9,100,0,0
+DR-MAQ-006,Maquillaje,Labial,Kora Colour,Gloss voluminizador,14.5,100,0,0
+DR-MAQ-007,Maquillaje,Labial,Aurélia,Labial cremoso,21,120,0,0
+DR-MAQ-008,Maquillaje,Máscara de pestañas,Velvet Noir,Máscara volumen,19.5,75,0,0
+DR-MAQ-009,Maquillaje,Máscara de pestañas,Kora Colour,Máscara alargadora,16.9,75,0,0
+DR-MAQ-010,Maquillaje,Máscara de pestañas,Druni Lab,Máscara waterproof,17.9,75,1,0
+DR-MAQ-011,Maquillaje,Colorete,Kora Colour,Colorete en crema,17.5,150,0,0
+DR-MAQ-012,Maquillaje,Colorete,Velvet Noir,Colorete en polvo,21,180,0,0
+DR-MAQ-013,Maquillaje,Corrector,Kora Colour,Corrector iluminador,15.9,100,0,0
+DR-MAQ-014,Maquillaje,Corrector,Velvet Noir,Corrector alta cobertura,19,100,0,0
+DR-PER-001,Perfume,Perfume,Maison Ámbar,Eau de Parfum Ámbar 50 ml,74,150,0,1
+DR-PER-002,Perfume,Perfume,Noctis,Eau de Parfum Nocturne 50 ml,68,150,0,1
+DR-PER-003,Perfume,Perfume,Sol & Sal,Eau de Toilette Cítrico 100 ml,39.9,120,0,0
+DR-PER-004,Perfume,Perfume,Maison Ámbar,Eau de Parfum Rosa Negra 30 ml,56,110,0,1
+DR-PER-005,Perfume,Perfume,Sol & Sal,Body Mist Vainilla,19.9,90,0,0
+DR-CAB-001,Cabello,Champú,Rizo Studio,Champú reparador,13.9,45,0,0
+DR-CAB-002,Cabello,Champú,Nordhaus Skin,Champú anticaspa,12.5,45,0,0
+DR-CAB-003,Cabello,Champú,Botanica 9,Champú sin sulfatos,14.9,45,0,0
+DR-CAB-004,Cabello,Mascarilla capilar,Rizo Studio,Mascarilla intensiva,18.5,60,0,0
+DR-CAB-005,Cabello,Mascarilla capilar,Rizo Studio,Mascarilla definición rizos,17.9,60,0,0
+DR-CAB-006,Cabello,Aceite y sérum capilar,Botanica 9,Aceite nutritivo,21,90,0,0
+DR-CAB-007,Cabello,Aceite y sérum capilar,Rizo Studio,Sérum anti-frizz,19.9,70,0,0
+DR-COR-001,Corporal,Crema corporal,Botanica 9,Crema corporal karité,14.9,40,0,0
+DR-COR-002,Corporal,Crema corporal,Sol & Sal,Leche corporal hidratante,12.9,40,0,0
+DR-COR-003,Corporal,Crema corporal,Druni Lab,Bálsamo corporal intenso,17.5,45,1,0
+DR-COR-004,Corporal,Gel de ducha,Botanica 9,Gel de ducha avena,7.9,30,0,0
+DR-COR-005,Corporal,Gel de ducha,Sol & Sal,Gel de ducha cítrico,6.9,30,0,0
+DR-COR-006,Corporal,Gel de ducha,Maison Ámbar,Gel de ducha perfumado,9.9,30,0,0
+DR-COR-007,Corporal,Exfoliante corporal,Sol & Sal,Exfoliante de azúcar,15.5,60,0,0

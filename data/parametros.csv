@@ -1,0 +1,16 @@
+parametro,valor,descripcion
+fecha_corte,2026-12-01,Fecha de corte de los datos (los KPIs y fórmulas se calculan a esta fecha)
+inicio_campana,2026-10-01,Primer día de envíos de las tres estrategias
+holdout_pct,0.15,Porcentaje de grupo de control (holdout) por estrategia
+radio_geofence_m,500,Radio del geofence de proximidad a tienda (metros)
+radio_alta_proximidad_m,150,Radio de alta proximidad: dispara la acción G1-A2 con cita en tienda
+frecuencia_min_horas_geo,72,Horas mínimas entre dos geo push al mismo cliente
+hora_inicio_envio,10,Primera hora permitida de envío (inclusive)
+hora_fin_envio,22,Primera hora NO permitida (exclusive)
+stock_minimo_geo,3,Unidades mínimas del producto objetivo en la tienda para lanzar un geo push
+aviso_serum_dias,10,S1-A1: días antes del agotamiento estimado
+recordatorio_serum_dias,3,S1-A2: días antes del agotamiento estimado
+umbral_retrasado,1.2,Cliente 'Retrasado' si días desde última compra / ritmo habitual > umbral
+umbral_inactivo,2,Cliente 'Inactivo' si días desde última compra / ritmo habitual > umbral
+ventana_atribucion_dias,7,Ventana de atribución de compra tras un envío (last-touch con apertura)
+ventana_conversion_muestra_dias,30,M1: días para considerar convertida una muestra
